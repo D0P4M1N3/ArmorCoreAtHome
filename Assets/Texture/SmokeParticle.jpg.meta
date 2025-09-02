@@ -1,0 +1,369 @@
+fileFormatVersion: 2
+guid: 32843223a535349478bdbd5b5e476197
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SmokeParticle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 286.6667
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 21, y: -8.333313}
+        - {x: 22, y: -5.333313}
+        - {x: 22, y: 0.666687}
+        - {x: 21, y: 3.666687}
+        - {x: 16, y: 8.666687}
+        - {x: 16, y: 10.666687}
+        - {x: 14, y: 15.666687}
+        - {x: 12, y: 15.666687}
+        - {x: 10, y: 17.666687}
+        - {x: 8, y: 17.666687}
+        - {x: 4, y: 19.666687}
+        - {x: 0, y: 19.666687}
+        - {x: -1, y: 18.666687}
+        - {x: -5, y: 17.666687}
+        - {x: -8, y: 15.666687}
+        - {x: -16, y: 11.666687}
+        - {x: -16, y: 9.666687}
+        - {x: -18, y: 6.666687}
+        - {x: -19, y: 6.666687}
+        - {x: -22, y: 3.666687}
+        - {x: -23, y: -2.333313}
+        - {x: -19, y: -11.333313}
+        - {x: -17, y: -11.333313}
+        - {x: -14, y: -14.333313}
+        - {x: -10, y: -15.333313}
+        - {x: -8, y: -18.333313}
+        - {x: -5, y: -19.333313}
+        - {x: 1, y: -19.333313}
+        - {x: 8, y: -16.333313}
+        - {x: 11, y: -12.333313}
+        - {x: 15, y: -12.333313}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: d5c86dddacbc783429a19c04a4fdb485
+      internalID: -864821429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 286.6667
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8db0beabf5d4d0459973c79a8a7fe8c
+      internalID: -151862601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_2
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 286.6667
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 738ddabab6af76d44ab440addb574065
+      internalID: 404333705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143.66667
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c515a089aa947c149b09e85878b44633
+      internalID: 999964044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_4
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 143.66667
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f206123dc6b94f4a9ac938b31e7efa4
+      internalID: -254115270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_5
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 143.66667
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1b180b8ff1db94984577123ed0fd6f
+      internalID: 126769408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0.66667175
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecb1bf55aa683f4c9d1c804a79bc3ed
+      internalID: 1361250155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0.66667175
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f14e661cc5c4e054fb431937ed23f078
+      internalID: 47024594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SmokeParticle_8
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 0.66667175
+        width: 143.33333
+        height: 143.33333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd76838b321bcbe4e845f93209118cbb
+      internalID: -731565764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SmokeParticle_0: -864821429
+      SmokeParticle_1: -151862601
+      SmokeParticle_2: 404333705
+      SmokeParticle_3: 999964044
+      SmokeParticle_4: -254115270
+      SmokeParticle_5: 126769408
+      SmokeParticle_6: 1361250155
+      SmokeParticle_7: 47024594
+      SmokeParticle_8: -731565764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
